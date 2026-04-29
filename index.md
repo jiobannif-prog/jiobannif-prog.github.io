@@ -1,6 +1,6 @@
 # Jiobanni Faustino portfolio
 
-I am a computer engineer at CSUF and plan to graduate in 2029
+I am a computer engineer at CSUF and plan to graduate in 2029.
 
 ## Favorite CPSC 120L Labs
 
