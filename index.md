@@ -1,4 +1,5 @@
-# Jiobanni Faustino portfolio
+
+# Jiobanni Faustino Portfolio
 
 I am a computer engineer at CSUF and plan to graduate in 2029.
 
