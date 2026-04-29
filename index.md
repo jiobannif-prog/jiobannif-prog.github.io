@@ -9,5 +9,5 @@ I loved lab 1 because it introduced me to coding. Not only was it a fun experien
 Lab 3
 I really enjoyed doing this lab 3 because it showed me how to correctly organize my line of code and how to format the code the specific way it was supposed to be.
 Lab 6
-I really loved lab 6 for multiple reasons. Two of the main reasons why I really enjoyed this lab was because it taught me how to play blackjack and had a very cooperative partner for this lab.
+I really loved lab 6 for multiple reasons but two stoodout the most. Two of the main reasons why I really enjoyed this lab was because it taught me how to play blackjack and had a very cooperative partner for this lab.
 
